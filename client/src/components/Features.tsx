@@ -152,7 +152,7 @@ export default function Features() {
                         ? 'bg-green-100 text-green-700'
                         : 'bg-cyan-50 text-cyan-700'
                     }`}>
-                      {feature.credits}
+                      {feature.access}
                     </span>
                   </div>
                   <p className="text-gray-600 text-sm leading-relaxed">
