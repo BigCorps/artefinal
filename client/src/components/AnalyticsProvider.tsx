@@ -33,10 +33,23 @@ export default function AnalyticsProvider() {
       const target = event.target instanceof Element ? event.target : null;
       const anchor = target?.closest('a');
       if (!anchor) return;
-      const href = anchor.href || anchor.getAttribute('href') || '';
+      let href = anchor.href || anchor.getAttribute('href') || '';
       const label = normalize(anchor.textContent);
+      try {
+        const destination = new URL(href, window.location.href);
+        if (destination.origin === 'https://ia.artefinal.app' && localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY) === 'granted') {
+          const source = new URL(window.location.href);
+          for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid']) {
+            const value = source.searchParams.get(key);
+            if (value && /^[A-Za-z0-9_.~-]{1,512}$/.test(value)) destination.searchParams.set(key,value);
+          }
+          anchor.href=destination.href;
+          // Never put the click identifier or arbitrary URL parameters in dataLayer.
+          href=destination.origin+destination.pathname;
+        }
+      } catch { /* Navigation must remain usable without analytics. */ }
 
-      if (href.includes('ia.artefinal.app')) {
+      if (href.includes('ia.artefinal.app') && localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY) === 'granted') {
         trackEvent('artefinal_app_click', {
           product: 'artefinal',
           link_url: href,
@@ -44,7 +57,7 @@ export default function AnalyticsProvider() {
           destination: href.includes('/login') ? 'login' : 'app',
         });
 
-        if (/começar grátis|comecar gratis/i.test(label)) {
+        if (!href.includes('/login')) {
           trackEvent('start_free', {
             product: 'artefinal',
             destination: 'ia.artefinal.app',
