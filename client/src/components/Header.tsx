@@ -58,11 +58,11 @@ export default function Header() {
             </Button>
           </a>
 
-          <a href="https://ia.artefinal.app">
+          <a href="/#features">
             <Button
               className="bg-gradient-to-r from-[#00AEEF] to-[#EC008C] hover:from-cyan-600 hover:to-magenta-700 text-white font-semibold"
             >
-              Começar Grátis
+              Escolher ferramenta
             </Button>
           </a>
         </div>
@@ -120,11 +120,11 @@ export default function Header() {
                 </Button>
               </a>
 
-              <a href="https://ia.artefinal.app" className="w-full">
+              <a href="/#features" className="w-full">
                 <Button
                   className="bg-gradient-to-r from-[#00AEEF] to-[#EC008C] hover:from-cyan-600 hover:to-magenta-700 text-white font-semibold w-full"
                 >
-                  Começar Grátis
+                  Escolher ferramenta
                 </Button>
               </a>
             </div>
