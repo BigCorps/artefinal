@@ -3,12 +3,12 @@ import { Button } from '@/components/ui/button';
 
 export default function CTA() {
   const benefits = [
-    'Processamento no navegador — seus arquivos nunca sobem para nossas servidores',
+    'Prévia antes de liberar os arquivos profissionais',
     'Sem anúncios nem watermarks',
     'Saída CMYK pronta para gráfica (PDF X-1a)',
     'Funções gratuitas sem necessidade de cadastro',
     'Disponível no navegador e no Google Play',
-    '20 créditos grátis ao criar sua conta',
+    'Escolha a ferramenta conforme sua necessidade',
   ];
 
   const highlights = [
@@ -34,7 +34,7 @@ export default function CTA() {
                 Pronto para produção.<br />Direto do navegador.
               </h2>
               <p className="text-lg text-white/90 leading-relaxed">
-                ArteFinal reúne as ferramentas que designers, gráficas e papelarias usam no dia a dia — PSD, PDF, PNG, EPS, tudo sem instalar nada, sem depender de software caro, sem enviar arquivos para servidores de terceiros.
+                ArteFinal reúne as ferramentas que designers, gráficas e papelarias usam no dia a dia — PSD, PDF, PNG, EPS, tudo sem instalar nada, sem depender de software caro, com processamento local ou no servidor conforme a ferramenta.
               </p>
             </div>
 
@@ -50,12 +50,12 @@ export default function CTA() {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
-              <a href="https://ia.artefinal.app">
+              <a href="#features">
                 <Button
                   size="lg"
                   className="bg-white text-cyan-600 hover:bg-gray-100 font-semibold group w-full sm:w-auto"
                 >
-                  Começar Grátis
+                  Escolher ferramenta
                   <ArrowRight size={18} className="ml-2 group-hover:translate-x-1 transition-transform" />
                 </Button>
               </a>
@@ -71,7 +71,7 @@ export default function CTA() {
             </div>
 
             <p className="text-sm text-white/70 text-center md:text-left">
-              ✓ Sem cartão de crédito &nbsp;·&nbsp; 20 créditos grátis &nbsp;·&nbsp; Cancele quando quiser
+              ✓ Prévia gratuita &nbsp;·&nbsp; Ferramentas online &nbsp;·&nbsp; Sem instalação
             </p>
           </div>
 
