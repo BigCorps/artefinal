@@ -5,11 +5,11 @@ import WorkflowAnimation from './WorkflowAnimation';
 export default function Hero() {
   const trustItems = [
     'Sem cartão de crédito necessário',
-    '20 créditos grátis ao criar conta',
-    'Seus arquivos não saem do seu navegador',
+    'Prévia gratuita antes de liberar o arquivo',
+    'Ferramentas gratuitas sem cadastro',
   ];
 
-  const description = `Arte-finalista com IA para gráficas, papelarias e estúdios de design. Edite PSDs, adicione sangria e marcas de corte, crie adesivos com linha de corte, vetorize logos, remova fundos, gere modelos 3D, fotos 3×4, QR codes, códigos de barras, orçamentos e muito mais — tudo no navegador, sem instalar nada.`;
+  const description = `Arte-finalista com IA para gráficas, papelarias e estúdios de design. Edite PSDs, adicione sangria e marcas de corte, crie adesivos com linha de corte, vetorize logos em várias cores, remova fundos, gere modelos 3D, fotos 3×4, QR codes, códigos de barras, orçamentos e muito mais — tudo no navegador, sem instalar nada.`;
 
   return (
     <section className="relative overflow-hidden bg-white pt-20 pb-32 md:pt-32 md:pb-48">
@@ -39,12 +39,12 @@ export default function Hero() {
           </div>
 
           <div className="flex flex-col gap-3 w-full">
-            <a href="https://ia.artefinal.app" className="w-full">
+            <a href="#features" className="w-full">
               <Button
                 size="lg"
                 className="bg-gradient-to-r from-[#00AEEF] to-[#EC008C] hover:opacity-90 text-white font-semibold group w-full"
               >
-                Começar Grátis
+                Escolher ferramenta
                   <ArrowRight size={18} className="ml-2 group-hover:translate-x-1 transition-transform" />
                 </Button>
               </a>
@@ -94,12 +94,12 @@ export default function Hero() {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <a href="https://ia.artefinal.app">
+              <a href="#features">
                 <Button
                   size="lg"
                   className="bg-gradient-to-r from-[#00AEEF] to-[#EC008C] hover:opacity-90 text-white font-semibold group w-full sm:w-auto"
                 >
-                  Começar Grátis
+                  Escolher ferramenta
                   <ArrowRight size={18} className="ml-2 group-hover:translate-x-1 transition-transform" />
                 </Button>
               </a>
