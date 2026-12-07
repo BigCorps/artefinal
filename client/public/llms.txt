@@ -63,3 +63,5 @@ min.IA, Convite IA, Pix Wiki e ConsultaTec são produtos da mesma empresa, a Big
 - Formatos PNG, JPG, SVG e PDF para impressão: https://www.artefinal.app/artigos/diferenca-entre-png-jpg-svg-e-pdf-para-impressao
 
 - Como criar uma linha de corte para adesivos personalizados e preparar o arquivo para impressão: https://www.artefinal.app/artigos/como-criar-linha-de-corte-para-adesivos-personalizados
+
+- Como remover o fundo de uma imagem e salvar em PNG transparente para impressão: https://www.artefinal.app/artigos/como-remover-fundo-de-imagem-e-salvar-png-transparente-para-impressao
